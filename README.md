@@ -74,3 +74,15 @@ The system was fully modeled and simulated in **Proteus Design Suite**, then phy
 
 - **IT24103485** — B.A. Sellapperuma
 - **IT24610799** — M.L.P. Kalpage
+
+---
+
+## 📄 License
+
+This project is licensed under the **MIT License**.
+
+You may use, copy, modify, merge, publish, distribute, sublicense, and sell copies of this software. You must include the copyright notice and this permission notice in all copies or substantial portions of the software. The software is provided **"as is"**, without warranty of any kind, express or implied.
+
+**Copyright (c) 2026 Bashitha Sellapperuma** — [it24103485@my.sliit.lk](mailto:it24103485@my.sliit.lk)
+
+See the [LICENSE](LICENSE) file for the full text of the license.
